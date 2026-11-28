@@ -15,7 +15,9 @@
  * Run with:  make test        (valgrind ./test_runner for memory checks)
  * Error messages printed during the run are EXPECTED - several tests
  * deliberately trigger the error paths (full array, empty queue, ...).
+ by the okk
  */
+
 
 #include "module1_staff.h"
 #include "module2_triage.h"
